@@ -1,0 +1,98 @@
+{
+  "format_version": 1,
+  "id": "mobile-suit-gundam-perfect-one-year-war-psx",
+  "name": "Mobile Suit Gundam - Perfect One Year War",
+  "kind": "recomp",
+  "platform": "psx",
+  "source_repo": "mobile-suit-gundam-perfect-one-year-war-recomp",
+  "rom_identity": {
+    "crc32": [
+      "e5c02966"
+    ],
+    "md5": [
+      "d3aafa84c379ac5032c47e0fc3dae866"
+    ],
+    "sha1": [
+      "06c7b9f9a2df375329f1ae011f298f9df4e82207"
+    ],
+    "disc_serials": [
+      "SLPS-00920"
+    ],
+    "sizes": [
+      745195920
+    ],
+    "filenames": [
+      "Mobile Suit Gundam - Perfect One Year War (Japan).cue",
+      "Mobile Suit Gundam - Perfect One Year War (Japan) (Track 1).bin"
+    ],
+    "track_counts": [
+      2
+    ],
+    "disc_fps": [
+      "1b3f525457b5a7f5bf62245bc845c5dede9a9d6e9345178c18dfe4bcedd55289"
+    ],
+    "require_cue": true
+  },
+  "rom_extensions": [
+    ".cue",
+    ".bin",
+    ".chd"
+  ],
+  "bios_identity": {
+    "required": true,
+    "name": "SCPH5500.BIN",
+    "profile": "SCPH5500",
+    "crc32": [
+      "ff3eeb8c"
+    ],
+    "md5": [
+      "8dd7d5296a650fac7319bce665a6a53c"
+    ],
+    "sha1": [
+      "b05def971d8ec59f346f2d9ac21fb742e3eb6917"
+    ],
+    "sha256": [
+      "9c0421858e217805f4abe18698afea8d5aa36ff0727eb8484944e00eb5e7eadb"
+    ],
+    "sizes": [
+      524288
+    ],
+    "filenames": [
+      "SCPH5500.BIN"
+    ]
+  },
+  "release": {
+    "github": "alexbeavs-ps1-ports/mobile-suit-gundam-perfect-one-year-war-recomp",
+    "allow_prerelease": false,
+    "asset_glob": {
+      "windows-x64": "mobile-suit-gundam-perfect-one-year-war-*-windows-x64.zip",
+      "linux-x64": "mobile-suit-gundam-perfect-one-year-war-*-linux-x64.zip",
+      "macos-arm64": "mobile-suit-gundam-perfect-one-year-war-*-macos-arm64.zip",
+      "macos-x64": "mobile-suit-gundam-perfect-one-year-war-*-macos-x64.zip"
+    }
+  },
+  "launch": {
+    "windows": "mobile_suit_gundam_perfect_one_year_war.exe",
+    "linux": "mobile_suit_gundam_perfect_one_year_war",
+    "macos": "mobile_suit_gundam_perfect_one_year_war"
+  },
+  "build": {
+    "source": {
+      "github": "alexbeavs-ps1-ports/mobile-suit-gundam-perfect-one-year-war-recomp",
+      "ref": ""
+    },
+    "toolchain": {
+      "id": "cmake-clang-v1",
+      "min_version": "1.0.14"
+    },
+    "generate": {
+      "engine": "psxrecomp",
+      "config": "game.toml"
+    },
+    "cmake": {
+      "build_dir": "build",
+      "target": "psx-runtime",
+      "config": "Release"
+    }
+  }
+}

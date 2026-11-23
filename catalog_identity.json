@@ -1,0 +1,46 @@
+{
+  "format_version": 1,
+  "game": {
+    "name": "Mobile Suit Gundam - Perfect One Year War",
+    "id": "SLPS-00920",
+    "boot_exe": "SLPS_009.20"
+  },
+  "marketing": {
+    "description": "",
+    "publisher": "",
+    "year": "",
+    "region": "Japan",
+    "players": 2
+  },
+  "rom_identity": {
+    "cue_name": "Mobile Suit Gundam - Perfect One Year War (Japan).cue",
+    "bin_name": "Mobile Suit Gundam - Perfect One Year War (Japan) (Track 1).bin",
+    "track_counts": [
+      2
+    ],
+    "require_cue": true,
+    "data_track": {
+      "size": 745195920,
+      "md5": "d3aafa84c379ac5032c47e0fc3dae866",
+      "sha1": "06c7b9f9a2df375329f1ae011f298f9df4e82207",
+      "crc32": "e5c02966"
+    },
+    "disc_fp": "1b3f525457b5a7f5bf62245bc845c5dede9a9d6e9345178c18dfe4bcedd55289"
+  },
+  "exe": {
+    "load_address": "0x80010000",
+    "entry_pc": "0x80011DF0",
+    "text_size": "0x00054000",
+    "stack_base": "0x801FFFF0"
+  },
+  "seeds": {
+    "count": 494,
+    "source": "boot_exe_jal"
+  },
+  "warnings": [],
+  "notes": [
+    "entry_pc/load_address/text_size/stack_base taken from PS-X EXE header.",
+    "seeds are first-pass boot-EXE JAL targets (+ entry); expect to grow as overlays / runtime paths are discovered.",
+    "required_disc_fp is psxrecomp-toc-v1 (matches runtime DiscIdentity)."
+  ]
+}

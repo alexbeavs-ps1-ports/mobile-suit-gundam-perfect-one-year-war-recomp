@@ -1,0 +1,59 @@
+# Autofilled by tools/new_project_layout/probe_disc.py from your legal dump.
+# Review before shipping. Runtime quirks / overlay seeds still need hand work.
+
+[game]
+name = "Mobile Suit Gundam - Perfect One Year War"
+id = "SLPS-00920"
+players = 2
+exe = "disc/SLPS_009.20"
+disc = "disc/Mobile Suit Gundam - Perfect One Year War (Japan).cue"
+discs = ["disc/Mobile Suit Gundam - Perfect One Year War (Japan).cue"]
+disc_serials = ["SLPS-00920"]
+load_address = "0x80010000"
+entry_pc = "0x80011DF0"
+text_size = "0x00054000"
+stack_base = "0x801FFFF0"
+
+# Digests are for data Track 01 (first BINARY FILE / TRACK 01).
+[prepare_disc]
+out_dir = "disc"
+bin_name = "Mobile Suit Gundam - Perfect One Year War (Japan) (Track 1).bin"
+cue_name = "Mobile Suit Gundam - Perfect One Year War (Japan).cue"
+boot_exe = "SLPS_009.20"
+known_sizes = [745195920]
+known_md5 = [
+  "d3aafa84c379ac5032c47e0fc3dae866",
+]
+known_sha1 = [
+  "06c7b9f9a2df375329f1ae011f298f9df4e82207",
+]
+known_crc32 = [
+  "e5c02966",
+]
+
+[recompiler]
+bios_config = "psxrecomp/bios/SCPH5500.toml"
+seeds = "seeds/ghidra_funcs.txt"
+out_dir = "generated"
+strict = true
+
+[runtime]
+openbios = false
+bios_hle = false
+window_title = "Mobile Suit Gundam - Perfect One Year War Recompiled"
+memcard_dir = "saves"
+overlay_cache = true
+
+[video]
+renderer = "opengl"
+aspect_ratio = "4:3"
+
+[controller]
+default_mode = "digital"
+
+# Online mount gate: digests + track count + optional TOC fingerprint
+# (see docs/NETPLAY.md).
+[netplay]
+require_cue = true
+required_tracks = 2
+required_disc_fp = "1b3f525457b5a7f5bf62245bc845c5dede9a9d6e9345178c18dfe4bcedd55289"
